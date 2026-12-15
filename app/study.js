@@ -418,4 +418,4 @@ $("condition").onchange = setCase;
 $("reveal").onclick = () => reveal($("effect").hidden);
 setCase();
 
-$("home").hidden=location.protocol!=="file:" && !location.pathname.includes("/joints-classification/app/");
+if (location.protocol === "file:" || location.pathname.includes("/joints-classification/app/")) $("home").href = $("home").dataset.local;
