@@ -1,8 +1,8 @@
 # Joint Classification · Faculty handoff
 
-Local review pending. The intended [repository](https://github.com/victogarcia4/joints-classification) is configured as origin. No publication of this lesson has been made.
+[Open Joint Classification](https://dr-garcia-joint-classification.netlify.app/) · [GitHub](https://github.com/victogarcia4/joints-classification) · [Chapters 7 and 8](https://dr-garcia-bones-and-joints.netlify.app/)
 
-## Review
+## Local master
 
 Open CH08 Video Review.html in the parent directory. Select the 02:40 master in Video/Joint Classification.mp4. Compare the synchronized [transcript](app/transcript.txt) and pronunciation against the teaching plan.
 
@@ -12,10 +12,10 @@ Chrome checks covered playback, speed, captions, all eight chapters, transcript,
 
 ## Media notes
 
-ModernGL renders textured surfaces with estimated depth from individual CGI views. Camera travel and the visible depth of tissue are limited. Motion and event timing are illustrative. The inset laboratory views come from the supplied 08 Skeletal Joints folder. Check reuse rights before public distribution.
+ModernGL renders textured surfaces with estimated depth from individual CGI views. Camera travel and the visible depth of tissue are limited. Motion and event timing are illustrative. The inset laboratory views come from the supplied 08 Skeletal Joints folder. The rights to reuse supplied laboratory images have not been independently verified.
 
+## Deployment record
 
+Dr. Garcia approved all four Chapter 8 videos on December 15, 2026. Netlify publishes the app directory from the main branch of this GitHub repository. Automatic builds are enabled. The 38 deployed files matched the [application revision](https://github.com/victogarcia4/joints-classification/commit/9483559af8a7ee60afc5ce8e9b38cd3bc86a2410). The server delivered video byte ranges with HTTP 206 and served the English captions as text/vtt.
 
-## After approval
-
-Confirm academic accuracy, audio and captions with faculty. Complete screen reader and physical device checks. Link the home control to the shared Netlify home while retaining local navigation. Deploy the app directory from main and update the shared chapter links. Test the hosted media and record the site URL and revision.
+Chrome checks on the public sites covered the eight lessons from the chapter home, playback and chapter seeking, English captions, playback speed, interactive transcripts, audio with still images, the atlas, narrated predictions, quiz scoring, retries and resets. All 22 term links in Common Joint Disorders opened the matching segment. Responsive checks covered 320 to 1366 CSS pixels, text up to 200%, additional spacing, high contrast and reduced motion. Axe-core reported no violations in the tested rule sets on the home and 40 activity views. Automated checks do not establish full accessibility conformance. Physical device and human screen reader reviews remain open.
